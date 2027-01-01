@@ -1,0 +1,7 @@
+:root{--bg:#e9f1f0;--plate:#fbfdfc;--ink:#12252b;--soft:#4b6168;--edge:#c9d8d6;--go:#14786d;--cu:#a24e2c}
+@media(prefers-color-scheme:dark){:root{--bg:#10191d;--plate:#1b282d;--ink:#e8f1ef;--soft:#9db2b5;--edge:#31434a;--go:#58c4b3;--cu:#e39a70}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Sofia Sans",system-ui,sans-serif}
+.pipe{height:22px;background:linear-gradient(#7a4026,#d98a61 28%,#f3b38d 38%,#b9694a 62%,#6d3820)}
+main{max-width:680px;margin:0 auto;padding:36px 20px 64px}h1{font-size:clamp(32px,7vw,46px);line-height:1.08;margin:0 0 14px;text-wrap:balance}h2{font-size:24px;margin:38px 0 8px}
+p{margin:0 0 14px}a{color:var(--go)}nav{display:flex;gap:20px;flex-wrap:wrap;margin:0 0 28px}details{background:var(--plate);border:1px solid var(--edge);border-radius:12px;margin:10px 0;padding:0 16px}summary{padding:14px 0;cursor:pointer;font-weight:600}
+.s{color:var(--soft);font-size:16px}hr{border:0;border-top:1px solid var(--edge);margin:44px 0}
